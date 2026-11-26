@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도쿄 투어 12.17 ~ 12.20</title>
+<style>
+:root{--bg:#fbf7f2;--card:#fff;--ink:#2a2622;--mute:#7a7066;--accent:#d6455d;--accent2:#2f5d8a;--line:#eadfd3;--chip:#fdecef}
+@media(prefers-color-scheme:dark){:root{--bg:#171512;--card:#221f1b;--ink:#f1ebe4;--mute:#a79c90;--accent:#ff7088;--accent2:#7fb2e3;--line:#35302a;--chip:#3a2228}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
+a{color:var(--accent2);text-decoration:none;border-bottom:1px dotted currentColor}
+header{padding:48px 20px 28px;text-align:center;background:linear-gradient(160deg,#d6455d,#f08a5d);color:#fff}
+header h1{margin:0 0 6px;font-size:clamp(24px,6vw,36px)}
+header p{margin:0;opacity:.92}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:10px 14px;scrollbar-width:none}
+nav a{flex:none;border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--ink);background:var(--card)}
+main{max-width:780px;margin:0 auto;padding:8px 16px 64px}
+section{margin-top:32px;scroll-margin-top:60px}
+h2{font-size:22px;margin:0 0 14px}
+h3{font-size:17px;margin:22px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+.card ul{margin:6px 0 0;padding-left:20px}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:2px 0 14px 18px}
+.tl li::before{content:"";position:absolute;left:-6px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.time{display:inline-block;background:var(--chip);color:var(--accent);font-weight:700;font-size:13px;padding:1px 9px;border-radius:99px;margin-right:6px;white-space:nowrap}
+.sub{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+.warn{background:#fff4d6;color:#6b4a00;border-radius:10px;padding:10px 14px;font-size:14px;margin-top:8px}
+@media(prefers-color-scheme:dark){.warn{background:#3b3220;color:#f3d79a}}
+code{background:var(--chip);color:var(--accent);padding:0 5px;border-radius:5px;font-size:.9em}
+.days{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}
+.days button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:7px 12px;cursor:pointer}
+.days button[aria-selected=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.day{display:none}.day.on{display:block}
+.chk label{display:flex;gap:10px;align-items:flex-start;padding:5px 0;cursor:pointer}
+.chk input{margin-top:6px;accent-color:var(--accent);width:18px;height:18px}
+.chk input:checked+span{text-decoration:line-through;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.grid ol{margin:0;padding-left:20px}
+.grid li{padding:3px 0}
+.sm{font-size:13px}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:24px}
+</style>
+</head>
+<body>
+<header>
+  <h1>✈️ 도쿄 투어</h1>
+  <p>무민과숭이❤️ · 12.17 (목) ~ 12.20 (일)</p>
+</header>
+<nav>
+  <a href="#info">항공·숙소</a><a href="#plan">일정</a><a href="#prep">사전 준비</a><a href="#check">준비물</a><a href="#food">맛집</a><a href="#tax">일본 면세</a><a href="#kr">한국 세관</a>
+</nav>
+<main>
+
+<section id="info">
+  <h2>1. 항공 및 숙소</h2>
+  <div class="card">
+    <b>항공편 (ZIPAIR)</b>
+    <ul>
+      <li><b>가는 편</b> 12/17(목) 인천 T1 <code>17:15</code> → 나리타 T1 북쪽윙 <code>19:40</code> (ZG043)</li>
+      <li><b>오는 편</b> 12/20(일) 나리타 T1 북쪽윙 <code>10:55</code> → 인천 T1 <code>13:35</code> (ZG044)</li>
+    </ul>
+  </div>
+  <div class="card">
+    <b>숙소</b> · <a href="https://www.google.com/maps/search/?api=1&query=APA+호텔+신주쿠-쿄엔마에" target="_blank" rel="noopener">APA 호텔 신주쿠-쿄엔마에</a>
+    <ul><li>나리타 도착 후 <b>N'EX</b> 탑승 → 신주쿠역 하차 → 택시(약 5분) 또는 마루노우치선 1정거장(신주쿠교엔마에역)</li></ul>
+  </div>
+</section>
+
+<section id="plan">
+  <h2>2. 일자별 타임테이블</h2>
+  <div class="days" role="tablist">
+    <button role="tab" aria-selected="true" data-d="d1">1일차 12/17</button>
+    <button role="tab" aria-selected="false" data-d="d2">2일차 12/18</button>
+    <button role="tab" aria-selected="false" data-d="d3">3일차 12/19</button>
+    <button role="tab" aria-selected="false" data-d="d4">4일차 12/20</button>
+  </div>
+
+  <div class="day on" id="d1">
+    <h3>🗓️ 12월 17일 (목) · 입국 및 로컬 야시장</h3>
+    <ul class="tl">
+      <li><span class="time">17:15 ~ 19:40</span>인천 T1 출발 및 나리타 T1 도착</li>
+      <li><span class="time">20:44 / 21:44</span>N'EX 탑승 → 신주쿠역 → 호텔 체크인<span class="sub">입국 수속에 따라 탑승 시간 변동</span></li>
+      <li><span class="time">22:00 ~ 24:00</span><a href="https://www.google.com/maps/search/?api=1&query=신주쿠+오모이데+요코초" target="_blank" rel="noopener">신주쿠 오모이데 요코초</a>
+        <span class="sub">짐을 푼 후 서쪽 출구로 이동, 쇼와 감성 골목에서 숯불 꼬치와 생맥주</span>
+        <div class="warn">💡 비행기 연착 시 24시간 영업하는 <a href="https://www.google.com/maps/search/?api=1&query=나기+라멘+신주쿠+골든가이" target="_blank" rel="noopener">나기 라멘 신주쿠 골든가이 본점</a>으로 유연하게 대처</div></li>
+    </ul>
+  </div>
+
+  <div class="day" id="d2">
+    <h3>🗓️ 12월 18일 (금) · NCLEX 시험 & 시부야/신주쿠 쇼핑</h3>
+    <ul class="tl">
+      <li><span class="time">07:05 ~ 07:30</span><a href="https://www.google.com/maps/search/?api=1&query=PMO西新宿" target="_blank" rel="noopener">니시신주쿠 피어슨 센터(PMO 8F)</a> 이동 (마루노우치선 6분)</li>
+      <li><span class="time">08:00 ~ 13:00</span><b>[여] NCLEX 시험 / [남] 모닝 카페 및 정찰</b></li>
+      <li><span class="time">13:15 ~ 14:30</span><b>시험 종료 합류 & 축하 런치 (수프카레)</b>
+        <span class="sub"><a href="https://www.google.com/maps/search/?api=1&query=도쿄+도미니카+신주쿠" target="_blank" rel="noopener">도쿄 도미니카 신주쿠 본점</a> · L.O. <code>15:00</code>. 금요일 런치 피크라 남자친구가 <code>12:45</code>경 먼저 대기 추천</span></li>
+      <li><span class="time">14:30 ~ 17:30</span><b>캣스트리트 & 시부야 쇼핑</b>
+        <span class="sub"><a href="https://www.google.com/maps/search/?api=1&query=MIYASHITA+PARK" target="_blank" rel="noopener">미야시타 파크</a>, 캣스트리트, 빈티지 숍</span></li>
+      <li><span class="time">17:30 ~ 19:30</span>시부야 <b>'푸른 동굴' 일루미네이션</b> 야간 산책 (요요기공원 방면)</li>
+      <li><span class="time">19:30 ~ 20:15</span>신주쿠교엔마에(숙소 방면) 복귀 및 휴식</li>
+      <li><span class="time">20:30 ~ 21:30</span><b>마사지</b> · <a href="https://www.google.com/maps/search/?api=1&query=Goo-it!+新宿御苑店" target="_blank" rel="noopener">Goo-it! 신주쿠교엔점</a>
+        <span class="sub">60분 전신 마사지 예약 확정. 엎드려 받으므로 식사 전에 받는 것이 좋음</span></li>
+      <li><span class="time">21:40 ~ 23:30</span><b>저녁 (야키니쿠)</b> · <a href="https://www.google.com/maps/search/?api=1&query=新宿+味楽亭" target="_blank" rel="noopener">신주쿠 미라쿠테이</a>
+        <span class="sub">마사지 직후 개운하게 즐기는 야키니쿠와 생맥주</span></li>
+    </ul>
+  </div>
+
+  <div class="day" id="d3">
+    <h3>🗓️ 12월 19일 (토) · 긴자 쇼핑 & 12월 한정 축제</h3>
+    <ul class="tl">
+      <li><span class="time">10:00 ~ 11:00</span><b>긴자 스페셜티 카페</b> · <a href="https://www.google.com/maps/search/?api=1&query=GLITCH+COFFEE+GINZA" target="_blank" rel="noopener">GLITCH COFFEE GINZA</a></li>
+      <li><span class="time">11:00 ~ 12:30</span><b>긴자 쇼핑</b> · <a href="https://www.google.com/maps/search/?api=1&query=Dover+Street+Market+Ginza" target="_blank" rel="noopener">도버 스트리트 마켓 긴자</a>, <a href="https://www.google.com/maps/search/?api=1&query=KOMEHYO+GINZA" target="_blank" rel="noopener">긴자 KOMEHYO</a> 등</li>
+      <li><span class="time">12:30 ~ 14:00</span><b>긴자 런치</b> · <a href="https://www.google.com/maps/search/?api=1&query=긴자+하치다이메+기헤이" target="_blank" rel="noopener">하치다이메 기헤이 긴자</a>
+        <span class="sub">갓 지은 솥밥 정식, 오전 중 웨이팅 보드 작성 필수</span></li>
+      <li><span class="time">14:00 ~ 15:30</span>오후 쇼핑 마무리 후 아사쿠사로 이동 (긴자선 직통 18분)</li>
+      <li><span class="time">16:00 ~ 19:00</span><b>센소지 하고이타이치 축제</b>
+        <span class="sub">도착하자마자 <a href="https://www.google.com/maps/search/?api=1&query=아사쿠사+센소지" target="_blank" rel="noopener">센소지</a>의 화려한 전통 나무패 야시장부터 관람</span>
+        <div class="warn">⚠️ 마지막 날은 19:00 조기 종료!</div></li>
+      <li><span class="time">19:00 ~ 21:00</span><b>아사쿠사 홉피거리 저녁</b> · <a href="https://www.google.com/maps/search/?api=1&query=아사쿠사+홉피거리" target="_blank" rel="noopener">홉피거리</a> 노포에서 규스지 니코미(소힘줄 조림)와 맥주</li>
+    </ul>
+  </div>
+
+  <div class="day" id="d4">
+    <h3>🗓️ 12월 20일 (일) · 귀국 (스케줄 앞당김)</h3>
+    <ul class="tl">
+      <li><span class="time">06:00 ~ 06:15</span>호텔 체크아웃 및 신주쿠역 이동</li>
+      <li><span class="time">06:34 ~ 07:55</span><b>나리타 익스프레스(N'EX) 탑승</b>
+        <div class="warn">⚠️ 주말 배차 간격 주의! <code>06:34</code>를 놓치면 <code>07:07</code> 열차</div></li>
+      <li><span class="time">08:00 ~ 10:55</span><b>세관 면세 반출 확인 (수하물 부치기 전!)</b> → ZIPAIR 수속 → 편의점 식사 → <code>10:55</code> 탑승</li>
+    </ul>
+  </div>
+</section>
+
+<section id="prep">
+  <h2>3. 한국에서 미리 해야 할 예약 & 세팅</h2>
+  <div class="card chk" data-key="prep">
+    <label><input type="checkbox"><span><b>Visit Japan Web 등록:</b> 여권 정보·일정 등록 후 <b>'입국/세관 통합 QR코드'</b> 스크린샷 캡처 필수</span></label>
+    <label><input type="checkbox"><span><b>Goo-it! 신주쿠교엔점 예약:</b> 핫페퍼 뷰티 또는 공식 홈페이지 · <code>12/18(금) 20:30</code> 전신 모미호구시 60분 / 2명 (여성 스태프 희망 시 지정 옵션 필수)</span></label>
+    <label><input type="checkbox"><span><b>신주쿠 미라쿠테이 야키니쿠 예약:</b> 구글맵 '예약하기' · <code>12/18(금) 21:40</code> / 2명</span></label>
+    <label><input type="checkbox"><span><b>Luup(공유 자전거) 앱 세팅:</b> SMS 인증, 신용카드 등록, 여권 스캔 인증, 교통 퀴즈 만점까지 한국에서 완료</span></label>
+  </div>
+</section>
+
+<section id="check">
+  <h2>4. 필수 체크 & 준비물</h2>
+  <div class="card">
+    <b>ZIPAIR 기내 수하물 (규격 엄수)</b>
+    <ul>
+      <li>1인당 최대 2개, <b>총합 7kg</b></li>
+      <li>1번째 <code>40×25×55cm</code>, 2번째 <code>35×25×45cm</code> 이내</li>
+      <li>당일 공항에서 무게 추가 불가! 초과 예상 시 출발 24시간 전까지 웹/앱에서 위탁 수하물 추가 결제</li>
+    </ul>
+  </div>
+  <div class="card"><b>💴 현금(엔화) 1,000엔권 넉넉히</b> — 1일차 오모이데 요코초, 3일차 축제 노점·홉피거리 등은 카드 결제가 안 되는 곳이 많습니다.</div>
+  <div class="card chk" data-key="pack">
+    <b>준비물 체크리스트</b>
+    <label><input type="checkbox"><span>110V 돼지코(A타입) 2~3개 & 멀티탭</span></label>
+    <label><input type="checkbox"><span>대용량 보조 배터리</span></label>
+    <label><input type="checkbox"><span>동전 지갑</span></label>
+    <label><input type="checkbox"><span>접이식 에코백 (쇼핑 후 짐 분리용)</span></label>
+    <label><input type="checkbox"><span>샤워기 필터</span></label>
+    <label><input type="checkbox"><span>겨울 의류: 12월 야간 기온 3~6도 대비 패딩, 목도리 필수</span></label>
+  </div>
+</section>
+
+<section id="food">
+  <h2>5. 2026 도쿄 맛집 & 카페 (지역별 예비용)</h2>
+  <div class="grid">
+    <div class="card"><b>🏙️ 신주쿠</b><ol>
+      <li>우동 신 <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=우동신+신주쿠" target="_blank" rel="noopener">지도</a> · <a href="https://www.instagram.com/udonshin_tokyo" target="_blank" rel="noopener">IG</a></span></li>
+      <li>규카츠 모토무라 신주쿠 본점 <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=규카츠+모토무라+신주쿠" target="_blank" rel="noopener">지도</a> · <a href="https://www.instagram.com/gyukatsu_motomura" target="_blank" rel="noopener">IG</a></span></li>
+      <li>라멘 하야시다 신주쿠 본점 <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=라멘+하야시다+신주쿠" target="_blank" rel="noopener">지도</a> · <a href="https://www.instagram.com/ramen_hayashida" target="_blank" rel="noopener">IG</a></span></li>
+      <li>4/4 SEASONS COFFEE <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=4%2F4+SEASONS+COFFEE" target="_blank" rel="noopener">지도</a> · <a href="https://www.instagram.com/allseasonscoffee" target="_blank" rel="noopener">IG</a></span></li>
+      <li>카페 알리야 <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=Cafe+Aaliya" target="_blank" rel="noopener">지도</a> · <a href="https://www.instagram.com/cafe_aaliya" target="_blank" rel="noopener">IG</a></span></li>
+    </ol></div>
+    <div class="card"><b>🐕 시부야 & 하라주쿠</b><ol>
+      <li>가츠동야 즈이초 <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=가츠동야+즈이초" target="_blank" rel="noopener">지도</a></span></li>
+      <li>몬자 모헤지 시부야 <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=몬자+모헤지+시부야" target="_blank" rel="noopener">지도</a> · <a href="https://www.instagram.com/moheji_official" target="_blank" rel="noopener">IG</a></span></li>
+      <li>I'm donut ? 시부야점 <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=I'm+donut+?+시부야" target="_blank" rel="noopener">지도</a> · <a href="https://www.instagram.com/i.m.donut" target="_blank" rel="noopener">IG</a></span></li>
+      <li>NEEL 진구마에점 <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=NEEL+진구마에" target="_blank" rel="noopener">지도</a> · <a href="https://www.instagram.com/neel_jingumae" target="_blank" rel="noopener">IG</a></span></li>
+      <li>푸글렌 도쿄 <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=Fuglen+Tokyo" target="_blank" rel="noopener">지도</a> · <a href="https://www.instagram.com/fuglentokyo" target="_blank" rel="noopener">IG</a></span></li>
+    </ol></div>
+    <div class="card"><b>💎 긴자</b><ol>
+      <li>츠지한 니혼바시 본점 <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=츠지한+니혼바시" target="_blank" rel="noopener">지도</a></span></li>
+      <li>긴자 카가리 본점 <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=긴자+카가리+본점" target="_blank" rel="noopener">지도</a></span></li>
+      <li>하치다이메 기헤이 긴자 <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=하치다이메+기헤이+긴자" target="_blank" rel="noopener">지도</a> · <a href="https://www.instagram.com/hachidaime.gihey" target="_blank" rel="noopener">IG</a></span></li>
+      <li>BONGEN COFFEE <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=BONGEN+COFFEE" target="_blank" rel="noopener">지도</a> · <a href="https://www.instagram.com/bongen_coffee" target="_blank" rel="noopener">IG</a></span></li>
+      <li>AGE.3 (아게산) <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=AGE.3+긴자" target="_blank" rel="noopener">지도</a> · <a href="https://www.instagram.com/age.3_ginza" target="_blank" rel="noopener">IG</a></span></li>
+    </ol></div>
+    <div class="card"><b>🚉 도쿄역 & 마루노우치</b><ol>
+      <li>네무로 하나마루 KITTE점 <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=네무로+하나마루+KITTE" target="_blank" rel="noopener">지도</a></span></li>
+      <li>로쿠린샤 (도쿄 라멘 스트리트) <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=로쿠린샤+도쿄역" target="_blank" rel="noopener">지도</a></span></li>
+      <li>에쉬레 메종 듀 베르 <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=에쉬레+메종+듀+베르+도쿄" target="_blank" rel="noopener">지도</a></span></li>
+      <li>카페 1894 <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=Cafe+1894" target="_blank" rel="noopener">지도</a></span></li>
+      <li>THE FRONT ROOM <span class="sm"><a href="https://www.google.com/maps/search/?api=1&query=THE+FRONT+ROOM+Marunouchi" target="_blank" rel="noopener">지도</a> · <a href="https://www.instagram.com/thefrontroom_marunouchi" target="_blank" rel="noopener">IG</a></span></li>
+    </ol></div>
+  </div>
+</section>
+
+<section id="tax">
+  <h2>6. 2026년 개편 일본 면세 가이드</h2>
+  <p>2026년 11월부터 일본 면세 제도가 <b>'매장에서 선결제 후, 공항에서 사후 환급'</b> 방식으로 개편되었습니다.</p>
+  <h3>📝 환급 절차 & 공항 주의사항</h3>
+  <div class="card"><ul>
+    <li><b>매장 결제 시:</b> 소비세(10%, 식품류 8%)가 <b>포함된 정가로 결제</b>. 여권을 제시하면 매장에서 세관 전산망에 구매 내역 등록</li>
+    <li><b>출국 당일(공항):</b> <b>반드시 수하물을 부치기 전</b> 세관 키오스크에 여권을 스캔해 환급(신용카드 등) 수령</li>
+  </ul>
+  <div class="warn">⚠️ 키오스크 확인 전에 짐을 부치면 환급이 거절됩니다. 100ml 이상 액체류는 기내 반입이 불가하므로 <b>키오스크 확인 ➡️ 캐리어에 넣기 ➡️ 수하물 부치기</b> 순서로 진행하세요.</div></div>
+  <h3>💰 유통업체별 환급률</h3>
+  <div class="card"><ul>
+    <li><b>드럭스토어, 가전 마트(돈키호테, 빅카메라), 단독 플래그십:</b> 수수료 없음 (10% 전액 환급)</li>
+    <li><b>백화점(이세탄, 미츠코시 등):</b> 약 1.55% 수수료 공제 (약 8.45% 환급). 게스트 카드 5% 선할인은 별도</li>
+  </ul></div>
+</section>
+
+<section id="kr">
+  <h2>7. 한국 귀국 시 세관 신고</h2>
+  <p>일본에서 구매한 모든 쇼핑 물품은 <b>1인당 미화 $800</b> 면세 한도를 적용받습니다.</p>
+  <div class="card"><ul>
+    <li><b>기본 면세 한도:</b> 1인당 <b>$800</b> (주류 2병, 담배 1보루, 향수 100ml는 별도 면세)</li>
+    <li><b>결제 팁:</b> 2인 합산($1,600)은 인정되지 않습니다. 의류/잡화를 많이 살 경우 <b>두 사람 카드로 각각 결제</b>해 각자 $800 한도 내로 맞추는 것이 유리합니다.</li>
+    <li><b>세금 계산:</b> <b>$800 초과분</b>에만 부과. 의류 간이세율 <b>18%</b></li>
+    <li><b>자진신고 혜택:</b> 산출세액의 <b>30% 감면</b>(최대 20만 원) → 실효세율 약 <b>12.6%</b></li>
+    <li><i>예시: $1,300 의류 구매 ➡️ 초과분 $500(약 70만 원)에 18% = 126,000원 ➡️ 30% 감면(-37,800원) ➡️ <b>최종 88,200원</b></i></li>
+  </ul></div>
+</section>
+
+</main>
+<footer>도쿄 투어 12.17 ~ 12.20 · 좋은 여행 되세요 ✈️</footer>
+
+<script>
+(function(){
+  var tabs=document.querySelectorAll('.days button');
+  function show(id){
+    tabs.forEach(function(b){b.setAttribute('aria-selected',b.dataset.d===id)});
+    document.querySelectorAll('.day').forEach(function(d){d.classList.toggle('on',d.id===id)});
+  }
+  tabs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.d)})});
+  document.querySelectorAll('.chk').forEach(function(box){
+    var key='tokyo-'+box.dataset.key,saved=[];
+    try{saved=JSON.parse(localStorage.getItem(key)||'[]')}catch(e){}
+    var inputs=box.querySelectorAll('input');
+    inputs.forEach(function(inp,i){
+      inp.checked=!!saved[i];
+      inp.addEventListener('change',function(){
+        var arr=[];inputs.forEach(function(x){arr.push(x.checked)});
+        try{localStorage.setItem(key,JSON.stringify(arr))}catch(e){}
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
